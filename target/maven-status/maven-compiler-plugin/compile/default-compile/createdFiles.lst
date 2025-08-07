@@ -1,0 +1,6 @@
+com\bancoabc\ExchangeResource.class
+com\bancoabc\dto\ExchangeResponse.class
+com\bancoabc\repository\ConsultaRepository.class
+com\bancoabc\model\Consulta.class
+com\bancoabc\service\ExchangeService.class
+com\bancoabc\client\TipoCambioClient.class

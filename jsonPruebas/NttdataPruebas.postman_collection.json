@@ -1,0 +1,34 @@
+{
+	"info": {
+		"_postman_id": "6d028722-5abc-4776-ae2e-65d6ee24cdfb",
+		"name": "NttdataPruebas",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "3062186"
+	},
+	"item": [
+		{
+			"name": "CasoDNIexito",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "CasoDNIError10veces",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "CasoDNIconsultasTotales",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
